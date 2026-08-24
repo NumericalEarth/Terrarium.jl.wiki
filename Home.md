@@ -1,1 +1,1 @@
-Welcome to the Terra.jl wiki!
+Welcome to the Terrarium.jl wiki!
